@@ -1,13 +1,85 @@
-body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+.container {
+
+    max-width: 800px;
+    /* height: 600px; */
+    /* border: 1px solid black; */
+    margin: auto;
+    padding: 0 20px;
+    padding-bottom: 20px;
+
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+
+.product-table-container {
+    
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Times New Roman', Times, serif;
+}
+
+#center {
+  width: 100%;
+  padding: 20px;
+}
+
+.container {
+  max-width: 768px;
+  height: 100%;
+  padding: 15px;
+  outline: 1px solid black;
+  outline-offset: -5px;
+  margin: auto;
+}
+
+.title {
+  margin-bottom: 15px;
+  font-size: 1.85rem;
+  font-weight: 500;
+}
+
+.btn {
+  min-width: 66px;
+  /* height: 30px; */
+  padding: 7px 10px;
+  border-radius: 4px;
+  color: white;
+  border: transparent;
+  cursor: pointer;
+  letter-spacing: .015rem;
+}
+
+.btn.add {
+  background-color: rgb(8, 206, 8) ;
+}
+
+.btn.clear,
+.btn.cancel {
+  background-color: rgb(19, 136, 214);
+}
+
+.btn:hover {
+  opacity: .8;
+}
+
+label {
+  font-size: 1.125rem;
+}
+
+input, select {
+  padding: 4px 10px;
+  /* appearance: none; */
+}
+
+
+.light-border {
+  border: 1px solid #bbb9b9;
 }
